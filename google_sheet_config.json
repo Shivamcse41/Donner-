@@ -1,0 +1,16 @@
+{
+  "title": "NayePankh Donor Pipeline",
+  "spreadsheet_id": "1KuzCUqsHUwS4hbbUagWHVG-meEse_laHud7L7TtX4lw",
+  "url": "https://docs.google.com/spreadsheets/d/1KuzCUqsHUwS4hbbUagWHVG-meEse_laHud7L7TtX4lw/edit",
+  "tab_name": "DonorPipeline",
+  "counter_tab": "BatchCounter",
+  "last_batch_id": "NPF-494",
+  "batch_count": 25,
+  "total_prospects": 494,
+  "total_sent_pipeline": 493,
+  "all_time_sent_incl_dec18": 540,
+  "target_emails": 1000,
+  "deadline": "2026-12-27",
+  "status": "PHASE 1 DONE (500/500) | PHASE 2 ACTIVE (540/1000)",
+  "max_target_emails": 1500
+}

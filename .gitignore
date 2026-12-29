@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

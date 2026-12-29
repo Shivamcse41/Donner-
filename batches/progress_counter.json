@@ -1,0 +1,178 @@
+{
+  "target_emails": 500,
+  "deadline": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "pre_batch_dec18_sent": 47,
+  "batches": {
+    "batch_01": {
+      "ids": "NPF-001..020",
+      "researched": 20,
+      "sent": 19,
+      "bounced": 3,
+      "delivered": 16
+    },
+    "batch_02": {
+      "ids": "NPF-021..040",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 2,
+      "delivered": 18
+    },
+    "batch_03": {
+      "ids": "NPF-041..060",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19
+    },
+    "batch_04": {
+      "ids": "NPF-061..080",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_05": {
+      "ids": "NPF-081..100",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19
+    },
+    "batch_06": {
+      "ids": "NPF-101..120",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 3,
+      "delivered": 17
+    },
+    "batch_07": {
+      "ids": "NPF-121..140",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 2,
+      "delivered": 18
+    },
+    "batch_08": {
+      "ids": "NPF-141..160",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19
+    },
+    "batch_09": {
+      "ids": "NPF-161..180",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_10": {
+      "ids": "NPF-181..200",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 5,
+      "delivered": 15
+    },
+    "batch_11": {
+      "ids": "NPF-201..220",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 2,
+      "delivered": 18
+    },
+    "batch_12": {
+      "ids": "NPF-221..240",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_13": {
+      "ids": "NPF-241..260",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 3,
+      "delivered": 17
+    },
+    "batch_14": {
+      "ids": "NPF-261..280",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_15": {
+      "ids": "NPF-281..300",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_16": {
+      "ids": "NPF-301..320",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19
+    },
+    "batch_17": {
+      "ids": "NPF-321..340",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 4,
+      "delivered": 16
+    },
+    "batch_18": {
+      "ids": "NPF-341..360",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19
+    },
+    "batch_19": {
+      "ids": "NPF-361..380",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 4,
+      "delivered": 16
+    },
+    "batch_20": {
+      "ids": "NPF-381..400",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 2,
+      "delivered": 18
+    },
+    "batch_21": {
+      "ids": "NPF-401..420",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_22": {
+      "ids": "NPF-421..440",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20
+    },
+    "batch_23": {
+      "ids": "NPF-441..454",
+      "researched": 14,
+      "sent": 14,
+      "bounced": 0,
+      "delivered": 14
+    }
+  },
+  "pipeline_total_researched": 454,
+  "pipeline_total_sent": 453,
+  "pipeline_total_delivered": 418,
+  "pipeline_total_bounced": 35,
+  "all_time_sent_incl_dec18": 500,
+  "remaining_to_500_sent_incl_dec18": 0,
+  "auto_send_authorized": true,
+  "all_time_delivered_incl_dec18": 465,
+  "target_achieved": true
+}
