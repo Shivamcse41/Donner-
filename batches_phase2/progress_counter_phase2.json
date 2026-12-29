@@ -33,15 +33,31 @@
       "bounced": 4,
       "delivered": 16,
       "replies": 0
+    },
+    "batch_28": {
+      "ids": "NPF-535..554",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20,
+      "replies": 0
+    },
+    "batch_29": {
+      "ids": "NPF-555..574",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 1,
+      "delivered": 19,
+      "replies": 0
     }
   },
-  "phase2_sent": 80,
-  "phase2_bounced": 10,
-  "phase2_delivered": 70,
-  "all_time_sent": 580,
-  "all_time_delivered": 535,
-  "remaining_to_1000": 420,
-  "remaining_to_1500": 920,
+  "phase2_sent": 120,
+  "phase2_bounced": 11,
+  "phase2_delivered": 109,
+  "all_time_sent": 620,
+  "all_time_delivered": 574,
+  "remaining_to_1000": 380,
+  "remaining_to_1500": 880,
   "fcra_verified": false,
-  "all_time_bounced": 45
+  "all_time_bounced": 46
 }
