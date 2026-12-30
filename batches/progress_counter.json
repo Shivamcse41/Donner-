@@ -1,7 +1,7 @@
 {
   "target_emails": 500,
   "deadline": "2026-12-27",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "pre_batch_dec18_sent": 47,
   "batches": {
     "batch_01": {
@@ -113,8 +113,8 @@
       "ids": "NPF-301..320",
       "researched": 20,
       "sent": 20,
-      "bounced": 1,
-      "delivered": 19
+      "bounced": 2,
+      "delivered": 18
     },
     "batch_17": {
       "ids": "NPF-321..340",
@@ -168,12 +168,12 @@
   },
   "pipeline_total_researched": 454,
   "pipeline_total_sent": 453,
-  "pipeline_total_delivered": 418,
-  "pipeline_total_bounced": 35,
+  "pipeline_total_delivered": 417,
+  "pipeline_total_bounced": 36,
   "all_time_sent_incl_dec18": 500,
   "remaining_to_500_sent_incl_dec18": 0,
   "auto_send_authorized": true,
-  "all_time_delivered_incl_dec18": 465,
+  "all_time_delivered_incl_dec18": 464,
   "target_achieved": true,
-  "notes": "Dec 28: NPF-321 Happiest Minds moved Bounced->Declined (FY27 committed); NPF-329 Westlife moved Delayed->Bounced. Net Phase 1 remains 453 sent / 35 bounced / 418 delivered."
+  "notes": "Dec 28: NPF-321 Happiest Minds moved Bounced->Declined (FY27 committed); NPF-329 Westlife moved Delayed->Bounced. Net Phase 1 remains 453 sent / 35 bounced / 418 delivered. Dec 30: NPF-303 JB Pharma moved Delayed->Bounced."
 }
