@@ -1,7 +1,7 @@
 {
   "phase": "Phase 2 (New 500 Emails -> 1,000 Total | Max 1,500)",
   "folder": "d:\\donner\\batches_phase2",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "phase2_target": 500,
   "batches": {
     "batch_24": {
@@ -65,15 +65,27 @@
       "bounced": 0,
       "delivered": 20,
       "replies": 0
+    },
+    "batch_32": {
+      "sent": 20,
+      "delivered": 20,
+      "bounced": 0,
+      "replies": 0
+    },
+    "batch_33": {
+      "sent": 20,
+      "delivered": 20,
+      "bounced": 0,
+      "replies": 0
     }
   },
-  "phase2_sent": 160,
+  "phase2_sent": 200,
   "phase2_bounced": 12,
-  "phase2_delivered": 148,
-  "all_time_sent": 660,
-  "all_time_delivered": 612,
-  "remaining_to_1000": 340,
-  "remaining_to_1500": 840,
+  "phase2_delivered": 188,
+  "all_time_sent": 700,
+  "all_time_delivered": 652,
+  "remaining_to_1000": 300,
+  "remaining_to_1500": 800,
   "fcra_verified": false,
   "all_time_bounced": 48
 }
