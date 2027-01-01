@@ -1,7 +1,7 @@
 {
   "phase": "Phase 2 (New 500 Emails -> 1,000 Total | Max 1,500)",
   "folder": "d:\\donner\\batches_phase2",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "phase2_target": 500,
   "batches": {
     "batch_24": {
@@ -68,24 +68,40 @@
     },
     "batch_32": {
       "sent": 20,
-      "delivered": 20,
-      "bounced": 0,
+      "delivered": 19,
+      "bounced": 1,
       "replies": 0
     },
     "batch_33": {
       "sent": 20,
-      "delivered": 20,
+      "delivered": 19,
+      "bounced": 1,
+      "replies": 0
+    },
+    "batch_34": {
+      "ids": "NPF-655..674",
+      "researched": 20,
+      "sent": 20,
       "bounced": 0,
+      "delivered": 20,
+      "replies": 0
+    },
+    "batch_35": {
+      "ids": "NPF-675..694",
+      "researched": 20,
+      "sent": 20,
+      "bounced": 0,
+      "delivered": 20,
       "replies": 0
     }
   },
-  "phase2_sent": 200,
-  "phase2_bounced": 12,
-  "phase2_delivered": 188,
-  "all_time_sent": 700,
-  "all_time_delivered": 652,
-  "remaining_to_1000": 300,
-  "remaining_to_1500": 800,
+  "phase2_sent": 240,
+  "phase2_bounced": 14,
+  "phase2_delivered": 226,
+  "all_time_sent": 740,
+  "all_time_delivered": 690,
+  "remaining_to_1000": 260,
+  "remaining_to_1500": 760,
   "fcra_verified": false,
-  "all_time_bounced": 48
+  "all_time_bounced": 50
 }
